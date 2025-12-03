@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: rgb(5, 5, 52);
+  color: white;
+  font-family: "poppins", sans-serif;
+  font-weight: 450;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: rgb(4, 4, 44);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+nav ul li a:hover {
+  color: rgb(153, 153, 226);
+  font-size: 1.04 rem;
+}
+
+.left {
+  font-size: 1.5rem;
+}
+
+.firstSection {
+  display: flex;
+  justify-content: space-around;
+  margin: 80px 0;
+  align-items: center;
+}
+
+.firstSection > div {
+  width: 40%;
+}
+
+.leftSection {
+  font-size: 2.4rem;
+  width: 30px;
+}
+
+.rightSection img {
+  height: 300px;
+}
+
+.purpel {
+  color: rgb(170, 107, 228);
+}
+
+.text-gray {
+  color: gray;
+}
+
+#element {
+  color: rgb(170, 107, 228);
+}
+
+.secondSection {
+  max-width: 80vw;
+  margin: auto;
+  height: 80vh;
+}
+
+.secondSection h1 {
+  font-size: 1.8rem;
+}
+
+.secondSection .box {
+  background-color: white;
+  width: 85vw;
+  height: 2px;
+  margin: 56px 0;
+  display: flex;
+}
+
+.secondSection .vertical {
+  height: 93px;
+  width: 1px;
+  background-color: white;
+  margin: 0 100px;
+}
+
+main hr {
+  border: 0;
+  background-color: rgb(170, 107, 228);
+  height: 1.2px;
+  margin: 40px 90px;
+  display: flex;
+}
+
+.image-top {
+  width: 35px;
+  position: relative;
+  top: -40px;
+  left: -12px;
+}
+
+.image-t {
+  width: 70px;
+  position: relative;
+  top: -40px;
+  left: -12px;
+}
+
+.vertical-Title {
+  position: relative;
+  top: 75px;
+  width: 150px;
+}
+
+.verical-Desc {
+  position: relative;
+  top: 86px;
+  color: gray;
+  width: 150px;
+  font-size: 12px;
+}
+
+footer {
+  background-color: #0e0e1a;
+  height: 250px;
+}
+
+.footer-Section {
+  display: flex;
+  margin: 23px 122px;
+  justify-content: space-evenly;
+}
+
+.footer-Section ul {
+  list-style: none;
+  text-decoration: none;
+  color: white;
+}
+
+.footer-Section > div {
+  width: 300px;
+  margin: 35px;
+}
+
+footer .footer-rights {
+  text-align: center;
+}
+
+
+footer {
+  background-color: #222;
+  color: #fff;
+  padding: 60px 20px 80px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-Section {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-Section div {
+  flex: 1 1 200px;
+}
+
+.footer-Section h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: rgb(116, 116, 185);
+}
+
+.footer-Section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-Section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-Section ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-Section ul li a:hover {
+  color: #6c63ff;
+}
+
+.footer-rights {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+@media (max-width: 768px) {
+  /* Stack first section vertically */
+  .firstSection {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Stack skills cards vertically */
+  .box {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Stack footer sections */
+  .footer-Section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  /* Navbar vertical for mobile */
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+

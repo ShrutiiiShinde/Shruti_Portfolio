@@ -1,0 +1,152 @@
+/* ---------------- PROJECTS PAGE ---------------- */
+nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 80px;
+  background-color: rgb(15, 15, 69);
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+}
+
+nav ul li {
+  list-style: none;
+  margin: 0 23px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+}
+
+nav ul li a:hover {
+  color: rgb(153, 153, 226);
+  font-size: 1.04 rem;
+}
+
+
+nav .left{
+  color: white;
+}
+
+/* ---------------- PROJECTS SECTION ---------------- */
+
+.projects-section{
+  max-width:90%;
+  margin:80px auto;
+  text-align:center;
+}
+
+.page-title{
+  font-size:2.4rem;
+  margin-bottom:40px;
+}
+
+/* FLEXBOX layout */
+
+.projects-grid{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  flex-wrap:wrap;
+}
+
+
+/* 3-column cards */
+
+.project-card{
+  background:#0f133d;
+  padding:20px 18px;
+  border-radius:10px;
+  border:2px solid transparent;
+
+  width:32%;       /* = 3 columns */
+
+  min-height:320px;
+  text-align:left;
+  transition:.3s ease;
+}
+
+.project-card:hover{
+  border-color: rgb(170,107,228);
+  transform: translateY(-6px);
+}
+
+/* Headings */
+
+.project-card h2{
+  color:white;
+  margin-bottom:10px;
+}
+
+.project-card p{
+  color:#ddd;
+  font-size:.95rem;
+  line-height:1.6;
+}
+
+/* Skill tags */
+
+.skill-tags{
+  display:block;
+  color: rgb(170,107,228);
+  margin-top:12px;
+  font-size:.85rem;
+}
+
+
+/* ---------- RESPONSIVE ---------- */
+
+/* Tablet – 2 columns */
+@media(max-width:1000px){
+  .project-card{
+    width:48%;
+  }
+}
+
+/* Mobile – 1 column */
+@media(max-width:700px){
+  .project-card{
+    width:100%;
+  }
+
+  .page-title{
+    font-size:2rem;
+  }
+}
+
+/* -------- PROJECTS PAGE BACKGROUND -------- */
+
+body{
+  background: radial-gradient(circle at top,
+    #1a1f6b 0%,
+    #0d1140 40%,
+    #050832 90%);
+}
+
+/* Make projects title visible */
+.section-title,
+h1{
+  color:white;
+  text-shadow: 0 0 12px rgba(157,140,255,0.6);
+}
+
+
+/* Enhance project cards contrast */
+.project-card{
+  box-shadow:0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* Extra glow on hover */
+.project-card:hover{
+  box-shadow:0 0 20px rgba(157,140,255,0.5);
+}
+
+body{
+    font-family: "poppins", sans-serif;
+}
+
+
